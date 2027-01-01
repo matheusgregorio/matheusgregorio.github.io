@@ -1,0 +1,9 @@
+{
+  "name": "acervo-static-filter-tests",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/static-search.test.cjs",
+    "test:browser": "node --test tests/browser.test.cjs"
+  },
+  "devDependencies": {"playwright": "1.62.1"}
+}
